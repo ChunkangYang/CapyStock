@@ -1,0 +1,747 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-21T22:11:56",
+ "dry_run": false,
+ "params": {
+  "n_period": 20,
+  "entry_breakout_days": 55,
+  "exit_breakout_days": 20,
+  "unit_risk_pct": 0.01,
+  "stop_n_mult": 2.0,
+  "pyramid_add_n_mult": 0.5,
+  "max_units_per_market": 4,
+  "max_total_units": 20,
+  "max_new_units_per_day": 4,
+  "drawdown_throttle_pct": 0.2,
+  "drawdown_recover_pct": 0.1,
+  "reentry_cooldown_days": 10,
+  "min_price_jpy": 50.0,
+  "max_price_age_days": 5,
+  "lot_size": 100,
+  "ledger_id": "auto-turtle",
+  "ledger_name": "🐢 海龜投資法模擬交易",
+  "initial_cash_jpy": 3000000
+ },
+ "universe_size": 3747,
+ "throttled": false,
+ "unit_risk_pct_used": 0.01,
+ "opened": [],
+ "closed": [],
+ "missed": [
+  {
+   "code": "6196",
+   "close": 1997.0,
+   "n": 52.0,
+   "last_fill_price": 1783.0,
+   "unit_index": 3,
+   "score": 4.115384615384615,
+   "action": "pyramid",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4847",
+   "close": 3610.0,
+   "n": 135.1,
+   "score": 7.246484085862325,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6159",
+   "close": 3155.0,
+   "n": 90.6,
+   "score": 5.187637969094923,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "184A",
+   "close": 605.0,
+   "n": 28.1,
+   "score": 4.448398576512456,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "9163",
+   "close": 3205.0,
+   "n": 88.6,
+   "score": 3.487584650112867,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "3726",
+   "close": 372.0,
+   "n": 12.05,
+   "score": 2.821576763485477,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "2667",
+   "close": 160.0,
+   "n": 12.65,
+   "score": 2.450592885375494,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "143A",
+   "close": 777.0,
+   "n": 19.7,
+   "score": 1.9796954314720814,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1967",
+   "close": 2374.0,
+   "n": 39.45,
+   "score": 1.6983523447401774,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1960",
+   "close": 1960.0,
+   "n": 61.15,
+   "score": 1.6680294358135732,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "3925",
+   "close": 1423.0,
+   "n": 30.2,
+   "score": 1.6556291390728477,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "7357",
+   "close": 1850.0,
+   "n": 27.05,
+   "score": 1.6266173752310535,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1438",
+   "close": 2763.0,
+   "n": 1.25,
+   "score": 1.6,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "2179",
+   "close": 868.0,
+   "n": 9.5,
+   "score": 1.5789473684210527,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1793",
+   "close": 2177.0,
+   "n": 29.15,
+   "score": 1.5437392795883362,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4771",
+   "close": 3330.0,
+   "n": 77.3,
+   "score": 1.3583441138421735,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6360",
+   "close": 6550.0,
+   "n": 151.5,
+   "score": 0.9900990099009901,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "8085",
+   "close": 4710.0,
+   "n": 97.25,
+   "score": 0.9768637532133676,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "3010",
+   "close": 203.0,
+   "n": 3.1,
+   "score": 0.9677419354838709,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "7859",
+   "close": 292.0,
+   "n": 10.65,
+   "score": 0.9389671361502347,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1815",
+   "close": 2340.0,
+   "n": 46.4,
+   "score": 0.9267241379310345,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6405",
+   "close": 1468.0,
+   "n": 47.1,
+   "score": 0.9129511677282378,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "7363",
+   "close": 1457.0,
+   "n": 48.85,
+   "score": 0.9007164790174002,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4196",
+   "close": 1407.0,
+   "n": 27.95,
+   "score": 0.8944543828264758,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "9888",
+   "close": 1732.0,
+   "n": 49.8,
+   "score": 0.8032128514056225,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "2183",
+   "close": 233.0,
+   "n": 6.85,
+   "score": 0.7299270072992701,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4635",
+   "close": 2739.0,
+   "n": 81.65,
+   "score": 0.6981016533986527,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4044",
+   "close": 5100.0,
+   "n": 147.5,
+   "score": 0.6779661016949152,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "9791",
+   "close": 1228.0,
+   "n": 29.0,
+   "score": 0.6551724137931034,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4231",
+   "close": 1197.0,
+   "n": 25.65,
+   "score": 0.6237816764132554,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "2911",
+   "close": 2305.0,
+   "n": 8.1,
+   "score": 0.617283950617284,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "1450",
+   "close": 1525.0,
+   "n": 19.55,
+   "score": 0.6138107416879796,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "5911",
+   "close": 2963.0,
+   "n": 37.2,
+   "score": 0.5913978494623655,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "215A",
+   "close": 1712.0,
+   "n": 74.4,
+   "score": 0.5779569892473118,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4343",
+   "close": 3550.0,
+   "n": 116.9,
+   "score": 0.5560307955517536,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "3968",
+   "close": 1000.0,
+   "n": 43.35,
+   "score": 0.5536332179930795,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "3896",
+   "close": 430.0,
+   "n": 10.85,
+   "score": 0.5529953917050692,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6013",
+   "close": 3405.0,
+   "n": 90.65,
+   "score": 0.5515719801434087,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "9636",
+   "close": 4480.0,
+   "n": 27.25,
+   "score": 0.5504587155963303,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4769",
+   "close": 1265.0,
+   "n": 18.65,
+   "score": 0.5361930294906166,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6592",
+   "close": 1870.0,
+   "n": 35.725,
+   "score": 0.5178446466060181,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "2317",
+   "close": 473.0,
+   "n": 9.7,
+   "score": 0.5154639175257733,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4301",
+   "close": 1947.0,
+   "n": 33.1,
+   "score": 0.5135951661631419,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6191",
+   "close": 1746.0,
+   "n": 41.3,
+   "score": 0.5084745762711865,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "9551",
+   "close": 3940.0,
+   "n": 89.5,
+   "score": 0.5027932960893855,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6145",
+   "close": 5630.0,
+   "n": 300.45,
+   "score": 0.49925112331502747,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4026",
+   "close": 1651.0,
+   "n": 45.05,
+   "score": 0.48834628190899004,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6150",
+   "close": 2860.0,
+   "n": 28.75,
+   "score": 0.48695652173913045,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "6744",
+   "close": 5190.0,
+   "n": 146.0,
+   "score": 0.4794520547945205,
+   "action": "entry",
+   "reason": "資金不足"
+  },
+  {
+   "code": "4258",
+   "close": 8690.0,
+   "n": 500.5,
+   "score": 0.4595404595404595,
+   "action": "entry",
+   "reason": "資金不足"
+  }
+ ],
+ "skipped": [
+  {
+   "code": "1726",
+   "reason": "價格資料過舊（2026-06-02）"
+  },
+  {
+   "code": "1776",
+   "reason": "價格資料過舊（2026-05-28）"
+  },
+  {
+   "code": "1909",
+   "reason": "價格資料過舊（2026-09-14）"
+  },
+  {
+   "code": "1948",
+   "reason": "價格資料過舊（2026-09-30）"
+  },
+  {
+   "code": "2134",
+   "reason": "股價過低（¥11.0）"
+  },
+  {
+   "code": "2162",
+   "reason": "價格資料過舊（2026-08-27）"
+  },
+  {
+   "code": "2180",
+   "reason": "價格資料過舊（2026-09-15）"
+  },
+  {
+   "code": "2315",
+   "reason": "股價過低（¥47.0）"
+  },
+  {
+   "code": "2344",
+   "reason": "價格資料過舊（2026-05-08）"
+  },
+  {
+   "code": "2370",
+   "reason": "股價過低（¥16.0）"
+  },
+  {
+   "code": "2388",
+   "reason": "股價過低（¥14.0）"
+  },
+  {
+   "code": "2540",
+   "reason": "價格資料過舊（2026-06-17）"
+  },
+  {
+   "code": "2586",
+   "reason": "股價過低（¥37.0）"
+  },
+  {
+   "code": "2686",
+   "reason": "價格資料過舊（2026-06-22）"
+  },
+  {
+   "code": "2692",
+   "reason": "價格資料過舊（2026-05-19）"
+  },
+  {
+   "code": "2763",
+   "reason": "價格資料過舊（2026-07-30）"
+  },
+  {
+   "code": "2997",
+   "reason": "價格資料過舊（2026-12-15）"
+  },
+  {
+   "code": "3070",
+   "reason": "股價過低（¥39.0）"
+  },
+  {
+   "code": "3079",
+   "reason": "價格資料過舊（2026-08-28）"
+  },
+  {
+   "code": "3133",
+   "reason": "股價過低（¥33.0）"
+  },
+  {
+   "code": "3189",
+   "reason": "股價過低（¥49.0）"
+  },
+  {
+   "code": "3198",
+   "reason": "價格資料過舊（2026-06-29）"
+  },
+  {
+   "code": "3271",
+   "reason": "價格資料過舊（2026-07-28）"
+  },
+  {
+   "code": "3294",
+   "reason": "價格資料過舊（2026-06-12）"
+  },
+  {
+   "code": "3480",
+   "reason": "價格資料過舊（2026-09-01）"
+  },
+  {
+   "code": "3544",
+   "reason": "價格資料過舊（2026-11-24）"
+  },
+  {
+   "code": "3546",
+   "reason": "價格資料過舊（2026-06-26）"
+  },
+  {
+   "code": "3593",
+   "reason": "價格資料過舊（2026-05-19）"
+  },
+  {
+   "code": "3664",
+   "reason": "股價過低（¥15.0）"
+  },
+  {
+   "code": "3667",
+   "reason": "股價過低（¥16.0）"
+  },
+  {
+   "code": "3670",
+   "reason": "價格資料過舊（2026-09-30）"
+  },
+  {
+   "code": "3672",
+   "reason": "股價過低（¥14.0）"
+  },
+  {
+   "code": "3676",
+   "reason": "價格資料過舊（2026-12-10）"
+  },
+  {
+   "code": "3681",
+   "reason": "價格資料過舊（2026-06-30）"
+  },
+  {
+   "code": "3686",
+   "reason": "股價過低（¥39.0）"
+  },
+  {
+   "code": "3777",
+   "reason": "股價過低（¥36.0）"
+  },
+  {
+   "code": "3787",
+   "reason": "價格資料過舊（2026-09-30）"
+  },
+  {
+   "code": "3823",
+   "reason": "股價過低（¥38.0）"
+  },
+  {
+   "code": "3856",
+   "reason": "價格資料過舊（2026-09-25）"
+  },
+  {
+   "code": "4171",
+   "reason": "價格資料過舊（2026-08-13）"
+  },
+  {
+   "code": "4178",
+   "reason": "價格資料過舊（2026-11-25）"
+  },
+  {
+   "code": "4316",
+   "reason": "價格資料過舊（2026-09-30）"
+  },
+  {
+   "code": "4367",
+   "reason": "價格資料過舊（2026-07-29）"
+  },
+  {
+   "code": "4384",
+   "reason": "價格資料過舊（2026-05-28）"
+  },
+  {
+   "code": "4449",
+   "reason": "價格資料過舊（2026-08-26）"
+  },
+  {
+   "code": "4464",
+   "reason": "價格資料過舊（2026-12-16）"
+  },
+  {
+   "code": "4494",
+   "reason": "價格資料過舊（2026-06-25）"
+  },
+  {
+   "code": "4530",
+   "reason": "價格資料過舊（2026-05-11）"
+  },
+  {
+   "code": "4556",
+   "reason": "價格資料過舊（2026-06-12）"
+  },
+  {
+   "code": "4563",
+   "reason": "股價過低（¥30.0）"
+  }
+ ],
+ "cash_jpy": 7400.0,
+ "market_value_jpy": 3609100.0,
+ "equity_jpy": 3616500.0,
+ "initial_cash_jpy": 3000000.0,
+ "realized_pnl_jpy": 275500.0,
+ "unrealized_pnl_jpy": 341000.0,
+ "total_return_pct": 0.2055,
+ "open_units": 9,
+ "open_codes": 4,
+ "closed_count": 35,
+ "holdings": [
+  {
+   "trade_id": "3d2bf8bc-f38a-4ae7-88fa-3ea1097dfec8",
+   "code": "6196",
+   "unit_index": 1,
+   "entry_date": "2026-11-04",
+   "entry_price": 1713.0,
+   "shares": 300,
+   "last_close": 1997.0,
+   "stop_line": 1657.2,
+   "unrealized_pnl_jpy": 85200.0
+  },
+  {
+   "trade_id": "9ee78a50-c25f-4517-87a1-2d3f53e5676a",
+   "code": "6196",
+   "unit_index": 2,
+   "entry_date": "2026-11-11",
+   "entry_price": 1783.0,
+   "shares": 400,
+   "last_close": 1997.0,
+   "stop_line": 1657.2,
+   "unrealized_pnl_jpy": 85600.0
+  },
+  {
+   "trade_id": "72a60a66-77be-440c-99bf-ae9a7ba2aeac",
+   "code": "6262",
+   "unit_index": 1,
+   "entry_date": "2026-11-05",
+   "entry_price": 773.0,
+   "shares": 100,
+   "last_close": 924.0,
+   "stop_line": 864.6,
+   "unrealized_pnl_jpy": 15100.0
+  },
+  {
+   "trade_id": "6d58d894-5286-48c4-a410-9f2d32b6c7a0",
+   "code": "6262",
+   "unit_index": 2,
+   "entry_date": "2026-11-07",
+   "entry_price": 805.0,
+   "shares": 1100,
+   "last_close": 924.0,
+   "stop_line": 864.6,
+   "unrealized_pnl_jpy": 130900.0
+  },
+  {
+   "trade_id": "ec639b77-dad7-4f64-967a-b2103044e40b",
+   "code": "6262",
+   "unit_index": 3,
+   "entry_date": "2026-12-12",
+   "entry_price": 915.0,
+   "shares": 1000,
+   "last_close": 924.0,
+   "stop_line": 864.6,
+   "unrealized_pnl_jpy": 9000.0
+  },
+  {
+   "trade_id": "861f9cad-5dba-40c0-a55f-52a28bb0e205",
+   "code": "3632",
+   "unit_index": 1,
+   "entry_date": "2026-11-11",
+   "entry_price": 453.0,
+   "shares": 100,
+   "last_close": 564.0,
+   "stop_line": 527.7,
+   "unrealized_pnl_jpy": 11100.0
+  },
+  {
+   "trade_id": "581fd517-9f39-473f-9afc-ca10c1d7b2ac",
+   "code": "3632",
+   "unit_index": 2,
+   "entry_date": "2026-11-28",
+   "entry_price": 497.0,
+   "shares": 100,
+   "last_close": 564.0,
+   "stop_line": 527.7,
+   "unrealized_pnl_jpy": 6700.0
+  },
+  {
+   "trade_id": "ed83c59c-4fcd-42ba-8f2b-3aab38c069c9",
+   "code": "3632",
+   "unit_index": 3,
+   "entry_date": "2026-12-12",
+   "entry_price": 559.0,
+   "shares": 100,
+   "last_close": 564.0,
+   "stop_line": 527.7,
+   "unrealized_pnl_jpy": 500.0
+  },
+  {
+   "trade_id": "9d4b9770-d163-48c6-a94e-1b0af88640e1",
+   "code": "4582",
+   "unit_index": 1,
+   "entry_date": "2026-12-12",
+   "entry_price": 123.0,
+   "shares": 100,
+   "last_close": 92.0,
+   "stop_line": 91.1,
+   "unrealized_pnl_jpy": -3100.0
+  }
+ ]
+}
