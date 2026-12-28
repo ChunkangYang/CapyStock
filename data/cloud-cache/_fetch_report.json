@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-25T14:16:40.275077+00:00",
+  "started_utc": "2026-12-28T17:13:58.833010+00:00",
   "codes_total": 3747,
   "batch_offset": 0,
   "universe_total": 3747,
@@ -70,12 +70,12 @@
       "path": "data/cloud-cache/2173_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "2195",
       "kind": "price",
-      "path": "data/cloud-cache/2195_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -3048,7 +3048,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "7133",
       "kind": "price",
       "path": "data/cloud-cache/7133_price.csv"
@@ -17200,7 +17200,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 241,
+      "rows": 242,
       "code": "75505",
       "kind": "price",
       "path": "data/cloud-cache/75505_price.csv"
@@ -17208,7 +17208,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 249,
+      "rows": 250,
       "code": "92025",
       "kind": "price",
       "path": "data/cloud-cache/92025_price.csv"
@@ -17640,7 +17640,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "1795",
       "kind": "price",
       "path": "data/cloud-cache/1795_price.csv"
@@ -20448,7 +20448,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "3600",
       "kind": "price",
       "path": "data/cloud-cache/3600_price.csv"
@@ -21376,7 +21376,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "4120",
       "kind": "price",
       "path": "data/cloud-cache/4120_price.csv"
@@ -21720,7 +21720,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "4365",
       "kind": "price",
       "path": "data/cloud-cache/4365_price.csv"
@@ -21862,12 +21862,12 @@
       "path": "data/cloud-cache/4463_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 245,
+      "rows": 0,
       "code": "4464",
       "kind": "price",
-      "path": "data/cloud-cache/4464_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -22992,7 +22992,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "5533",
       "kind": "price",
       "path": "data/cloud-cache/5533_price.csv"
@@ -23264,7 +23264,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "5905",
       "kind": "price",
       "path": "data/cloud-cache/5905_price.csv"
@@ -23312,7 +23312,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "5922",
       "kind": "price",
       "path": "data/cloud-cache/5922_price.csv"
@@ -23942,12 +23942,12 @@
       "path": "data/cloud-cache/6199_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6203",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6203_price.csv"
     },
     {
       "ok": true,
@@ -24006,236 +24006,236 @@
       "path": "data/cloud-cache/6228_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6229",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6229_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6230",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6230_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6231",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6231_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6233",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6233_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6239",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6239_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6245",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6245_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6246",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6246_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6248",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6248_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6249",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6249_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6257",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6257_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6262",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6262_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6265",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6265_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6267",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6267_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6276",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6276_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6286",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6286_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6291",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6291_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6292",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6292_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6307",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6307_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6316",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6316_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6317",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6317_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6322",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6322_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6325",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6325_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6327",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6327_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6334",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6334_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6335",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6335_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6336",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6336_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6337",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6337_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6338",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6338_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6342",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6342_price.csv"
     },
     {
       "ok": true,
@@ -24246,52 +24246,52 @@
       "path": "data/cloud-cache/6343_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6346",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6346_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6347",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6347_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6356",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6356_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6357",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6357_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6360",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6360_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6365",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6365_price.csv"
     },
     {
       "ok": true,
@@ -24302,84 +24302,84 @@
       "path": "data/cloud-cache/6366_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6378",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6378_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6380",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6380_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6382",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6382_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6384",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6384_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6391",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6391_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6392",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6392_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6393",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6393_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6396",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6396_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6400",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6400_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6402",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6402_price.csv"
     },
     {
       "ok": false,
@@ -24390,84 +24390,84 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6405",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6405_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6408",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6408_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6424",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6424_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6425",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6425_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6428",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6428_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6433",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6433_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6444",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6444_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6466",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6466_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6467",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6467_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6469",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6469_price.csv"
     },
     {
       "ok": true,
@@ -24478,36 +24478,36 @@
       "path": "data/cloud-cache/6470_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6482",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6482_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6484",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6484_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6485",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6485_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6488",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6488_price.csv"
     },
     {
       "ok": false,
@@ -24518,44 +24518,44 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6492",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6492_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6493",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6493_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6494",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6494_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6495",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6495_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6496",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6496_price.csv"
     },
     {
       "ok": true,
@@ -24566,12 +24566,12 @@
       "path": "data/cloud-cache/6497_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6505",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6505_price.csv"
     },
     {
       "ok": true,
@@ -24582,20 +24582,20 @@
       "path": "data/cloud-cache/6513_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6518",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6518_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6524",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6524_price.csv"
     },
     {
       "ok": true,
@@ -24606,28 +24606,28 @@
       "path": "data/cloud-cache/6538_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6540",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6540_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6543",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6543_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6546",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6546_price.csv"
     },
     {
       "ok": true,
@@ -24638,36 +24638,36 @@
       "path": "data/cloud-cache/6547_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6549",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6549_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6551",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6551_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6552",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6552_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6555",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6555_price.csv"
     },
     {
       "ok": false,
@@ -24678,36 +24678,36 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6566",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6566_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6570",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6570_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6578",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6578_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6599",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6599_price.csv"
     },
     {
       "ok": true,
@@ -24718,76 +24718,76 @@
       "path": "data/cloud-cache/6614_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6625",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6625_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6626",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6626_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6627",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6627_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6629",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6629_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6633",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6633_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6634",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6634_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6635",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6635_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6637",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6637_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6643",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6643_price.csv"
     },
     {
       "ok": true,
@@ -24798,28 +24798,28 @@
       "path": "data/cloud-cache/6647_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6648",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6648_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6654",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6654_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6656",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6656_price.csv"
     },
     {
       "ok": true,
@@ -24846,28 +24846,28 @@
       "path": "data/cloud-cache/6662_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6663",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6663_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6664",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6664_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6666",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6666_price.csv"
     },
     {
       "ok": true,
@@ -24894,20 +24894,20 @@
       "path": "data/cloud-cache/6675_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6676",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6676_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6677",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6677_price.csv"
     },
     {
       "ok": true,
@@ -24926,28 +24926,28 @@
       "path": "data/cloud-cache/6694_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6699",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6699_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6721",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6721_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6730",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6730_price.csv"
     },
     {
       "ok": true,
@@ -24966,20 +24966,20 @@
       "path": "data/cloud-cache/6736_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6743",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6743_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6748",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6748_price.csv"
     },
     {
       "ok": true,
@@ -25022,52 +25022,52 @@
       "path": "data/cloud-cache/6775_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6776",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6776_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6777",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6777_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6778",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6778_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6786",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6786_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6797",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6797_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6803",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6803_price.csv"
     },
     {
       "ok": true,
@@ -25086,12 +25086,12 @@
       "path": "data/cloud-cache/6822_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6824",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6824_price.csv"
     },
     {
       "ok": true,
@@ -25102,28 +25102,28 @@
       "path": "data/cloud-cache/6832_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6834",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6834_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6835",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6835_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6836",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6836_price.csv"
     },
     {
       "ok": true,
@@ -25134,12 +25134,12 @@
       "path": "data/cloud-cache/6837_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6838",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6838_price.csv"
     },
     {
       "ok": true,
@@ -25166,12 +25166,12 @@
       "path": "data/cloud-cache/6853_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6855",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6855_price.csv"
     },
     {
       "ok": true,
@@ -25182,28 +25182,28 @@
       "path": "data/cloud-cache/6858_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6862",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6862_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6863",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6863_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6864",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6864_price.csv"
     },
     {
       "ok": true,
@@ -25214,20 +25214,20 @@
       "path": "data/cloud-cache/6867_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6870",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6870_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6874",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6874_price.csv"
     },
     {
       "ok": true,
@@ -25246,12 +25246,12 @@
       "path": "data/cloud-cache/6882_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6888",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6888_price.csv"
     },
     {
       "ok": true,
@@ -25262,12 +25262,12 @@
       "path": "data/cloud-cache/6890_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6894",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6894_price.csv"
     },
     {
       "ok": true,
@@ -25280,18 +25280,18 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "6898",
       "kind": "price",
       "path": "data/cloud-cache/6898_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6899",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6899_price.csv"
     },
     {
       "ok": false,
@@ -25302,20 +25302,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6904",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6904_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6907",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6907_price.csv"
     },
     {
       "ok": true,
@@ -25326,12 +25326,12 @@
       "path": "data/cloud-cache/6912_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6915",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6915_price.csv"
     },
     {
       "ok": true,
@@ -25342,20 +25342,20 @@
       "path": "data/cloud-cache/6918_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6919",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6919_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6926",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6926_price.csv"
     },
     {
       "ok": true,
@@ -25366,12 +25366,12 @@
       "path": "data/cloud-cache/6927_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6928",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6928_price.csv"
     },
     {
       "ok": true,
@@ -25382,44 +25382,44 @@
       "path": "data/cloud-cache/6932_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6942",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6942_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6943",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6943_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6946",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6946_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6955",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6955_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6960",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6960_price.csv"
     },
     {
       "ok": true,
@@ -25430,12 +25430,12 @@
       "path": "data/cloud-cache/6964_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6969",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6969_price.csv"
     },
     {
       "ok": true,
@@ -25446,20 +25446,20 @@
       "path": "data/cloud-cache/6977_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6982",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6982_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6989",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6989_price.csv"
     },
     {
       "ok": true,
@@ -25478,12 +25478,12 @@
       "path": "data/cloud-cache/6994_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "6998",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/6998_price.csv"
     },
     {
       "ok": true,
@@ -25494,20 +25494,20 @@
       "path": "data/cloud-cache/7014_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7018",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7018_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7021",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7021_price.csv"
     },
     {
       "ok": true,
@@ -25526,12 +25526,12 @@
       "path": "data/cloud-cache/7030_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7035",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7035_price.csv"
     },
     {
       "ok": true,
@@ -25550,44 +25550,44 @@
       "path": "data/cloud-cache/7040_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7042",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7042_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7044",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7044_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7057",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7057_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7058",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7058_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7060",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7060_price.csv"
     },
     {
       "ok": true,
@@ -25606,12 +25606,12 @@
       "path": "data/cloud-cache/7065_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7081",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7081_price.csv"
     },
     {
       "ok": false,
@@ -25638,36 +25638,36 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7120",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7120_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7122",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7122_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7126",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7126_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7127",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7127_price.csv"
     },
     {
       "ok": false,
@@ -25694,28 +25694,28 @@
       "path": "data/cloud-cache/7134_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7135",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7135_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7150",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7150_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7161",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7161_price.csv"
     },
     {
       "ok": false,
@@ -25726,12 +25726,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7175",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7175_price.csv"
     },
     {
       "ok": false,
@@ -25766,28 +25766,28 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7192",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7192_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7196",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7196_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7208",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7208_price.csv"
     },
     {
       "ok": false,
@@ -25798,44 +25798,44 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7213",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7213_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7214",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7214_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7215",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7215_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7217",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7217_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7218",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7218_price.csv"
     },
     {
       "ok": false,
@@ -25854,12 +25854,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7228",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7228_price.csv"
     },
     {
       "ok": false,
@@ -25878,20 +25878,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7247",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7247_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7254",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7254_price.csv"
     },
     {
       "ok": false,
@@ -25902,28 +25902,28 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7256",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7256_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7264",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7264_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7265",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7265_price.csv"
     },
     {
       "ok": true,
@@ -25934,68 +25934,68 @@
       "path": "data/cloud-cache/7266_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7271",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7271_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7273",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7273_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7277",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7277_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7279",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7279_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7284",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7284_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7287",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7287_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7291",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7291_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7292",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7292_price.csv"
     },
     {
       "ok": false,
@@ -26022,20 +26022,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7314",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7314_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7354",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7354_price.csv"
     },
     {
       "ok": false,
@@ -26046,12 +26046,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7358",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7358_price.csv"
     },
     {
       "ok": false,
@@ -26070,20 +26070,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7377",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7377_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7399",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7399_price.csv"
     },
     {
       "ok": false,
@@ -26094,12 +26094,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7413",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7413_price.csv"
     },
     {
       "ok": false,
@@ -26118,20 +26118,20 @@
       "path": "data/cloud-cache/7417_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7422",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7422_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7425",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7425_price.csv"
     },
     {
       "ok": false,
@@ -26142,12 +26142,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7427",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7427_price.csv"
     },
     {
       "ok": true,
@@ -26166,20 +26166,20 @@
       "path": "data/cloud-cache/7435_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7442",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7442_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7443",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7443_price.csv"
     },
     {
       "ok": false,
@@ -26206,52 +26206,52 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7461",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7461_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7462",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7462_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7463",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7463_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7464",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7464_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7472",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7472_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7477",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7477_price.csv"
     },
     {
       "ok": false,
@@ -26262,28 +26262,28 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7481",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7481_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7486",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7486_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7487",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7487_price.csv"
     },
     {
       "ok": false,
@@ -26302,12 +26302,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "7500",
       "kind": "price",
-      "path": "data/cloud-cache/7500_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -26334,20 +26334,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7506",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7506_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7509",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7509_price.csv"
     },
     {
       "ok": true,
@@ -26358,28 +26358,28 @@
       "path": "data/cloud-cache/7512_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7514",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7514_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7515",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7515_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7521",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7521_price.csv"
     },
     {
       "ok": false,
@@ -26390,12 +26390,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7524",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7524_price.csv"
     },
     {
       "ok": false,
@@ -26430,12 +26430,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7544",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7544_price.csv"
     },
     {
       "ok": false,
@@ -26598,12 +26598,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "7619",
       "kind": "price",
-      "path": "data/cloud-cache/7619_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -26702,12 +26702,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7678",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7678_price.csv"
     },
     {
       "ok": false,
@@ -26750,12 +26750,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7702",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7702_price.csv"
     },
     {
       "ok": false,
@@ -26894,12 +26894,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "7795",
       "kind": "price",
-      "path": "data/cloud-cache/7795_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -26974,12 +26974,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7813",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7813_price.csv"
     },
     {
       "ok": false,
@@ -26998,12 +26998,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7819",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7819_price.csv"
     },
     {
       "ok": false,
@@ -27134,12 +27134,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "7871",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/7871_price.csv"
     },
     {
       "ok": false,
@@ -27462,12 +27462,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "7997",
       "kind": "price",
-      "path": "data/cloud-cache/7997_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -27710,12 +27710,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8139",
       "kind": "price",
-      "path": "data/cloud-cache/8139_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28006,28 +28006,28 @@
       "error": "empty"
     },
     {
+      "ok": true,
+      "source": "yfinance",
+      "rows": 252,
+      "code": "8704",
+      "kind": "price",
+      "path": "data/cloud-cache/8704_price.csv"
+    },
+    {
       "ok": false,
       "source": "yfinance",
       "rows": 0,
-      "code": "8704",
+      "code": "8705",
       "kind": "price",
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
-      "code": "8705",
-      "kind": "price",
-      "path": "data/cloud-cache/8705_price.csv"
-    },
-    {
-      "ok": true,
-      "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8737",
       "kind": "price",
-      "path": "data/cloud-cache/8737_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28038,28 +28038,28 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8746",
       "kind": "price",
-      "path": "data/cloud-cache/8746_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8747",
       "kind": "price",
-      "path": "data/cloud-cache/8747_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8769",
       "kind": "price",
-      "path": "data/cloud-cache/8769_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28070,12 +28070,12 @@
       "path": "data/cloud-cache/8772_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8783",
       "kind": "price",
-      "path": "data/cloud-cache/8783_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28086,36 +28086,36 @@
       "path": "data/cloud-cache/8789_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8835",
       "kind": "price",
-      "path": "data/cloud-cache/8835_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8836",
       "kind": "price",
-      "path": "data/cloud-cache/8836_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8841",
       "kind": "price",
-      "path": "data/cloud-cache/8841_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8844",
       "kind": "price",
-      "path": "data/cloud-cache/8844_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28126,52 +28126,52 @@
       "path": "data/cloud-cache/8864_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8869",
       "kind": "price",
-      "path": "data/cloud-cache/8869_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8871",
       "kind": "price",
-      "path": "data/cloud-cache/8871_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8887",
       "kind": "price",
-      "path": "data/cloud-cache/8887_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8891",
       "kind": "price",
-      "path": "data/cloud-cache/8891_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8894",
       "kind": "price",
-      "path": "data/cloud-cache/8894_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8898",
       "kind": "price",
-      "path": "data/cloud-cache/8898_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28182,20 +28182,20 @@
       "path": "data/cloud-cache/8904_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8908",
       "kind": "price",
-      "path": "data/cloud-cache/8908_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8912",
       "kind": "price",
-      "path": "data/cloud-cache/8912_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28214,20 +28214,20 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8918",
       "kind": "price",
-      "path": "data/cloud-cache/8918_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8920",
       "kind": "price",
-      "path": "data/cloud-cache/8920_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28238,20 +28238,20 @@
       "error": "empty"
     },
     {
-      "ok": true,
-      "source": "yfinance",
-      "rows": 252,
-      "code": "8928",
-      "kind": "price",
-      "path": "data/cloud-cache/8928_price.csv"
-    },
-    {
       "ok": false,
       "source": "yfinance",
       "rows": 0,
-      "code": "8929",
+      "code": "8928",
       "kind": "price",
       "error": "empty"
+    },
+    {
+      "ok": true,
+      "source": "yfinance",
+      "rows": 252,
+      "code": "8929",
+      "kind": "price",
+      "path": "data/cloud-cache/8929_price.csv"
     },
     {
       "ok": true,
@@ -28262,28 +28262,28 @@
       "path": "data/cloud-cache/8931_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8944",
       "kind": "price",
-      "path": "data/cloud-cache/8944_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8945",
       "kind": "price",
-      "path": "data/cloud-cache/8945_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8946",
       "kind": "price",
-      "path": "data/cloud-cache/8946_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28294,12 +28294,12 @@
       "path": "data/cloud-cache/8995_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "8996",
       "kind": "price",
-      "path": "data/cloud-cache/8996_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28310,44 +28310,44 @@
       "path": "data/cloud-cache/9012_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9017",
       "kind": "price",
-      "path": "data/cloud-cache/9017_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9028",
       "kind": "price",
-      "path": "data/cloud-cache/9028_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9029",
       "kind": "price",
-      "path": "data/cloud-cache/9029_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9033",
       "kind": "price",
-      "path": "data/cloud-cache/9033_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9034",
       "kind": "price",
-      "path": "data/cloud-cache/9034_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28358,28 +28358,28 @@
       "path": "data/cloud-cache/9036_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9049",
       "kind": "price",
-      "path": "data/cloud-cache/9049_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9051",
       "kind": "price",
-      "path": "data/cloud-cache/9051_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9057",
       "kind": "price",
-      "path": "data/cloud-cache/9057_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28398,12 +28398,12 @@
       "path": "data/cloud-cache/9060_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9063",
       "kind": "price",
-      "path": "data/cloud-cache/9063_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28422,12 +28422,12 @@
       "path": "data/cloud-cache/9073_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9074",
       "kind": "price",
-      "path": "data/cloud-cache/9074_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28438,28 +28438,28 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9083",
       "kind": "price",
-      "path": "data/cloud-cache/9083_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9087",
       "kind": "price",
-      "path": "data/cloud-cache/9087_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9115",
       "kind": "price",
-      "path": "data/cloud-cache/9115_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28470,28 +28470,28 @@
       "path": "data/cloud-cache/9127_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9130",
       "kind": "price",
-      "path": "data/cloud-cache/9130_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9145",
       "kind": "price",
-      "path": "data/cloud-cache/9145_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9160",
       "kind": "price",
-      "path": "data/cloud-cache/9160_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28518,12 +28518,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9206",
       "kind": "price",
-      "path": "data/cloud-cache/9206_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28534,12 +28534,12 @@
       "path": "data/cloud-cache/9213_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9220",
       "kind": "price",
-      "path": "data/cloud-cache/9220_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28566,12 +28566,12 @@
       "path": "data/cloud-cache/9248_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9249",
       "kind": "price",
-      "path": "data/cloud-cache/9249_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28592,7 +28592,7 @@
     {
       "ok": true,
       "source": "yfinance",
-      "rows": 251,
+      "rows": 252,
       "code": "9265",
       "kind": "price",
       "path": "data/cloud-cache/9265_price.csv"
@@ -28614,20 +28614,20 @@
       "path": "data/cloud-cache/9306_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9307",
       "kind": "price",
-      "path": "data/cloud-cache/9307_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9308",
       "kind": "price",
-      "path": "data/cloud-cache/9308_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28638,12 +28638,12 @@
       "path": "data/cloud-cache/9311_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9312",
       "kind": "price",
-      "path": "data/cloud-cache/9312_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28654,12 +28654,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9322",
       "kind": "price",
-      "path": "data/cloud-cache/9322_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28670,12 +28670,12 @@
       "path": "data/cloud-cache/9325_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9327",
       "kind": "price",
-      "path": "data/cloud-cache/9327_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28686,44 +28686,44 @@
       "path": "data/cloud-cache/9339_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9340",
       "kind": "price",
-      "path": "data/cloud-cache/9340_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9351",
       "kind": "price",
-      "path": "data/cloud-cache/9351_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9353",
       "kind": "price",
-      "path": "data/cloud-cache/9353_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9355",
       "kind": "price",
-      "path": "data/cloud-cache/9355_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9360",
       "kind": "price",
-      "path": "data/cloud-cache/9360_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28734,20 +28734,20 @@
       "path": "data/cloud-cache/9361_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9362",
       "kind": "price",
-      "path": "data/cloud-cache/9362_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9363",
       "kind": "price",
-      "path": "data/cloud-cache/9363_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -28766,36 +28766,36 @@
       "path": "data/cloud-cache/9366_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9367",
       "kind": "price",
-      "path": "data/cloud-cache/9367_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9368",
       "kind": "price",
-      "path": "data/cloud-cache/9368_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9369",
       "kind": "price",
-      "path": "data/cloud-cache/9369_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9376",
       "kind": "price",
-      "path": "data/cloud-cache/9376_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28830,12 +28830,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9417",
       "kind": "price",
-      "path": "data/cloud-cache/9417_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28846,12 +28846,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9421",
       "kind": "price",
-      "path": "data/cloud-cache/9421_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28878,20 +28878,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
-      "source": "yfinance",
-      "rows": 0,
-      "code": "9436",
-      "kind": "price",
-      "error": "empty"
-    },
-    {
       "ok": true,
       "source": "yfinance",
       "rows": 252,
+      "code": "9436",
+      "kind": "price",
+      "path": "data/cloud-cache/9436_price.csv"
+    },
+    {
+      "ok": false,
+      "source": "yfinance",
+      "rows": 0,
       "code": "9439",
       "kind": "price",
-      "path": "data/cloud-cache/9439_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -28950,12 +28950,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9476",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9476_price.csv"
     },
     {
       "ok": false,
@@ -28974,12 +28974,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9537",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9537_price.csv"
     },
     {
       "ok": true,
@@ -29046,12 +29046,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9639",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9639_price.csv"
     },
     {
       "ok": true,
@@ -29078,12 +29078,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9656",
       "kind": "price",
-      "path": "data/cloud-cache/9656_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29110,12 +29110,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9686",
       "kind": "price",
-      "path": "data/cloud-cache/9686_price.csv"
+      "error": "empty"
     },
     {
       "ok": true,
@@ -29134,12 +29134,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9698",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9698_price.csv"
     },
     {
       "ok": false,
@@ -29158,12 +29158,12 @@
       "path": "data/cloud-cache/9704_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9708",
       "kind": "price",
-      "path": "data/cloud-cache/9708_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29174,28 +29174,28 @@
       "error": "empty"
     },
     {
+      "ok": true,
+      "source": "yfinance",
+      "rows": 252,
+      "code": "9713",
+      "kind": "price",
+      "path": "data/cloud-cache/9713_price.csv"
+    },
+    {
       "ok": false,
       "source": "yfinance",
       "rows": 0,
-      "code": "9713",
+      "code": "9720",
       "kind": "price",
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
-      "code": "9720",
-      "kind": "price",
-      "path": "data/cloud-cache/9720_price.csv"
-    },
-    {
-      "ok": true,
-      "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9723",
       "kind": "price",
-      "path": "data/cloud-cache/9723_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29206,28 +29206,28 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9731",
       "kind": "price",
-      "error": "empty"
-    },
-    {
-      "ok": false,
-      "source": "yfinance",
-      "rows": 0,
-      "code": "9733",
-      "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9731_price.csv"
     },
     {
       "ok": true,
       "source": "yfinance",
       "rows": 252,
+      "code": "9733",
+      "kind": "price",
+      "path": "data/cloud-cache/9733_price.csv"
+    },
+    {
+      "ok": false,
+      "source": "yfinance",
+      "rows": 0,
       "code": "9753",
       "kind": "price",
-      "path": "data/cloud-cache/9753_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29246,28 +29246,28 @@
       "error": "empty"
     },
     {
+      "ok": false,
+      "source": "yfinance",
+      "rows": 0,
+      "code": "9763",
+      "kind": "price",
+      "error": "empty"
+    },
+    {
       "ok": true,
       "source": "yfinance",
       "rows": 252,
-      "code": "9763",
-      "kind": "price",
-      "path": "data/cloud-cache/9763_price.csv"
-    },
-    {
-      "ok": false,
-      "source": "yfinance",
-      "rows": 0,
       "code": "9767",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9767_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9768",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9768_price.csv"
     },
     {
       "ok": false,
@@ -29302,12 +29302,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9799",
       "kind": "price",
-      "path": "data/cloud-cache/9799_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29326,12 +29326,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9818",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9818_price.csv"
     },
     {
       "ok": false,
@@ -29374,20 +29374,20 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9845",
       "kind": "price",
-      "path": "data/cloud-cache/9845_price.csv"
+      "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9846",
       "kind": "price",
-      "path": "data/cloud-cache/9846_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29406,12 +29406,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9854",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9854_price.csv"
     },
     {
       "ok": false,
@@ -29430,12 +29430,12 @@
       "path": "data/cloud-cache/9857_price.csv"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9867",
       "kind": "price",
-      "path": "data/cloud-cache/9867_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29486,12 +29486,12 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9895",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9895_price.csv"
     },
     {
       "ok": false,
@@ -29526,12 +29526,12 @@
       "error": "empty"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "yfinance",
-      "rows": 252,
+      "rows": 0,
       "code": "9908",
       "kind": "price",
-      "path": "data/cloud-cache/9908_price.csv"
+      "error": "empty"
     },
     {
       "ok": false,
@@ -29558,20 +29558,20 @@
       "error": "empty"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9929",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9929_price.csv"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "yfinance",
-      "rows": 0,
+      "rows": 252,
       "code": "9930",
       "kind": "price",
-      "error": "empty"
+      "path": "data/cloud-cache/9930_price.csv"
     },
     {
       "ok": false,
@@ -29582,20 +29582,20 @@
       "error": "empty"
     },
     {
-      "ok": true,
-      "source": "yfinance",
-      "rows": 252,
-      "code": "9950",
-      "kind": "price",
-      "path": "data/cloud-cache/9950_price.csv"
-    },
-    {
       "ok": false,
       "source": "yfinance",
       "rows": 0,
-      "code": "9955",
+      "code": "9950",
       "kind": "price",
       "error": "empty"
+    },
+    {
+      "ok": true,
+      "source": "yfinance",
+      "rows": 252,
+      "code": "9955",
+      "kind": "price",
+      "path": "data/cloud-cache/9955_price.csv"
     },
     {
       "ok": false,
@@ -29983,10 +29983,10 @@
     }
   ],
   "summary": {
-    "ok": 3162,
-    "fail": 585,
+    "ok": 3304,
+    "fail": 443,
     "total": 3747
   },
-  "ended_utc": "2026-12-25T14:19:51.068191+00:00",
-  "elapsed_sec": 190.8
+  "ended_utc": "2026-12-28T17:19:37.153035+00:00",
+  "elapsed_sec": 338.3
 }
