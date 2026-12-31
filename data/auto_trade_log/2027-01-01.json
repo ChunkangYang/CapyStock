@@ -1,0 +1,563 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2026-12-31T20:44:26",
+ "dry_run": false,
+ "params": {
+  "position_jpy": 300000,
+  "max_open": 15,
+  "max_new_per_day": 3,
+  "stop_pct": 0.07,
+  "lot_size": 100,
+  "fee_bps": 0.0,
+  "slippage_bps": 0.0,
+  "max_price_age_days": 5,
+  "min_premium_pct": -0.5,
+  "min_price_jpy": 50.0,
+  "reentry_cooldown_days": 20,
+  "off_list_exit_days": 5,
+  "off_list_cooldown_days": 5,
+  "time_stop_days": 15,
+  "time_stop_band_pct": 0.05,
+  "missed_top_n": 5
+ },
+ "pocket_candidates": 84,
+ "advanced_trades": 15,
+ "opened": [],
+ "closed": [],
+ "off_list_exits": [],
+ "skipped": [
+  {
+   "code": "7743",
+   "name": "シード",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "3856",
+   "name": "Ａｂａｌａｎｃｅ",
+   "reason": "價格資料過舊（2026-09-25，98 日前）"
+  },
+  {
+   "code": "3676",
+   "name": "デジハＨＤ",
+   "reason": "價格資料過舊（2026-12-10，22 日前）"
+  },
+  {
+   "code": "3480",
+   "name": "ジェイ・エス・ビー",
+   "reason": "價格資料過舊（2026-09-01，122 日前）"
+  },
+  {
+   "code": "3787",
+   "name": "テクノマセマティカル",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "7709",
+   "name": "クボテック",
+   "reason": "價格資料過舊（2026-09-30，93 日前）"
+  },
+  {
+   "code": "2411",
+   "name": "ゲンダイエージェンシー",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "4316",
+   "name": "ビーマップ",
+   "reason": "價格資料過舊（2026-09-30，93 日前）"
+  },
+  {
+   "code": "7643",
+   "name": "ダイイチ",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "3143",
+   "name": "オーウイル",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "3681",
+   "name": "ブイキューブ",
+   "reason": "價格資料過舊（2026-06-30，185 日前）"
+  },
+  {
+   "code": "4320",
+   "name": "ＣＥホールディングス",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "9248",
+   "name": "人・夢・技術グループ",
+   "reason": "出場冷卻中（2027-01-06 前不買回）"
+  },
+  {
+   "code": "2162",
+   "name": "ｎｍｓ",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "4443",
+   "name": "Ｓａｎｓａｎ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "7851",
+   "name": "カワセコンピ",
+   "reason": "價格資料過舊（2026-09-30，93 日前）"
+  },
+  {
+   "code": "7173",
+   "name": "東京きらぼし",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "7593",
+   "name": "ＶＴホールディングス",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "8361",
+   "name": "大垣共立銀行",
+   "reason": "出場冷卻中（2027-01-05 前不買回）"
+  },
+  {
+   "code": "7476",
+   "name": "アズワン",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "8366",
+   "name": "滋賀銀行",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "6875",
+   "name": "メガチップス",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥9520.0）"
+  },
+  {
+   "code": "9956",
+   "name": "バローホールディングス",
+   "reason": "折價異常 -53.0%（疑似分割/錯價）"
+  },
+  {
+   "code": "9928",
+   "name": "ミロク情報サービス",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "4494",
+   "name": "バリオセキュア",
+   "reason": "價格資料過舊（2026-06-25，190 日前）"
+  },
+  {
+   "code": "6941",
+   "name": "山一電機",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥7240.0）"
+  },
+  {
+   "code": "2175",
+   "name": "エス・エム・エス",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "6918",
+   "name": "アバールデータ",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "2883",
+   "name": "大冷",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "7719",
+   "name": "東京衡機",
+   "reason": "出場冷卻中（2027-01-14 前不買回）"
+  },
+  {
+   "code": "6495",
+   "name": "宮入バルブ製作所",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "4212",
+   "name": "積水樹脂",
+   "reason": "已持有同一檔"
+  },
+  {
+   "code": "2768",
+   "name": "双日",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥5381.0）"
+  },
+  {
+   "code": "4633",
+   "name": "サカタインクス",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "4617",
+   "name": "中国塗料",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥3435.0）"
+  },
+  {
+   "code": "6855",
+   "name": "日本電子材料",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥5910.0）"
+  },
+  {
+   "code": "7058",
+   "name": "共栄セキュリ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "6696",
+   "name": "トラースＯＰ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "7018",
+   "name": "内海造船",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥9460.0）"
+  },
+  {
+   "code": "7359",
+   "name": "東京通信グループ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "9439",
+   "name": "M・H・GROUP LTD.",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "1812",
+   "name": "鹿島建設",
+   "reason": "每筆金額不足 1 單位（100 股 × ¥5072.0）"
+  },
+  {
+   "code": "5820",
+   "name": "三ッ星",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "6549",
+   "name": "ＤＭソリュ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "6307",
+   "name": "サンセイ",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "9854",
+   "name": "愛眼",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "6656",
+   "name": "インスペック",
+   "reason": "折價異常 -56.0%（疑似分割/錯價）"
+  },
+  {
+   "code": "7135",
+   "name": "Ｊクラフト",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "2926",
+   "name": "篠崎屋",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  },
+  {
+   "code": "5471",
+   "name": "大同特殊鋼",
+   "reason": "額度已滿（持倉已達上限 15 檔）"
+  }
+ ],
+ "missed": [
+  {
+   "code": "4320",
+   "name": "ＣＥホールディングス",
+   "rank": 12,
+   "drop_pct": 0.5103297831387141,
+   "close": 1634.0,
+   "would_cost_jpy": 163400.0,
+   "reason": "持倉已達上限 15 檔"
+  },
+  {
+   "code": "4443",
+   "name": "Ｓａｎｓａｎ",
+   "rank": 15,
+   "drop_pct": 0.4681081081081081,
+   "close": 1961.0,
+   "would_cost_jpy": 196100.0,
+   "reason": "持倉已達上限 15 檔"
+  },
+  {
+   "code": "7173",
+   "name": "東京きらぼし",
+   "rank": 17,
+   "drop_pct": 0.4211127713808561,
+   "close": 1206.0,
+   "would_cost_jpy": 241200.0,
+   "reason": "持倉已達上限 15 檔"
+  },
+  {
+   "code": "7593",
+   "name": "ＶＴホールディングス",
+   "rank": 18,
+   "drop_pct": 0.4092927912538435,
+   "close": 536.0,
+   "would_cost_jpy": 268000.0,
+   "reason": "持倉已達上限 15 檔"
+  },
+  {
+   "code": "8366",
+   "name": "滋賀銀行",
+   "rank": 21,
+   "drop_pct": 0.39561524787675295,
+   "close": 1821.0,
+   "would_cost_jpy": 182100.0,
+   "reason": "持倉已達上限 15 檔"
+  }
+ ],
+ "cash_jpy": 2555142642900.0,
+ "market_value_jpy": 3789900.0,
+ "equity_jpy": 2555146432800.0,
+ "initial_cash_jpy": 3000000.0,
+ "realized_pnl_jpy": 2555143287900.0,
+ "unrealized_pnl_jpy": 144900.0,
+ "total_return_pct": 851714.4776,
+ "open_count": 15,
+ "closed_count": 112,
+ "holdings": [
+  {
+   "trade_id": "ebb4bb0a-4dae-448e-8c75-669776ffa546",
+   "code": "2162",
+   "name": "ｎｍｓ",
+   "entry_date": "2026-08-07",
+   "entry_price": 536.0,
+   "shares": 500,
+   "last_close": 538.0,
+   "last_close_date": "2026-08-27",
+   "stop_line": 484.2,
+   "high_water": 538.0,
+   "market_value_jpy": 269000.0,
+   "unrealized_pnl_jpy": 1000.0,
+   "unrealized_pnl_pct": 0.0037313432835820895
+  },
+  {
+   "trade_id": "3783f3a8-8b9c-472f-b4ef-0bc4f1a3924b",
+   "code": "3787",
+   "name": "テクノマセマティカル",
+   "entry_date": "2026-09-22",
+   "entry_price": 676.0,
+   "shares": 400,
+   "last_close": 680.0,
+   "last_close_date": "2026-09-30",
+   "stop_line": 632.4,
+   "high_water": 680.0,
+   "market_value_jpy": 272000.0,
+   "unrealized_pnl_jpy": 1600.0,
+   "unrealized_pnl_pct": 0.005917159763313609
+  },
+  {
+   "trade_id": "4d8095ef-3f7a-4078-b123-1aba589330ab",
+   "code": "2874",
+   "name": "ヨコレイ",
+   "entry_date": "2026-11-14",
+   "entry_price": 1713.0,
+   "shares": 100,
+   "last_close": 2149.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 1998.57,
+   "high_water": 2149.0,
+   "market_value_jpy": 214900.0,
+   "unrealized_pnl_jpy": 43600.0,
+   "unrealized_pnl_pct": 0.2545242265032107
+  },
+  {
+   "trade_id": "d525b2be-e65f-442d-a261-740b6f037d7c",
+   "code": "7743",
+   "name": "シード",
+   "entry_date": "2026-12-02",
+   "entry_price": 787.0,
+   "shares": 300,
+   "last_close": 787.0,
+   "last_close_date": "2026-12-21",
+   "stop_line": 731.91,
+   "high_water": 787.0,
+   "market_value_jpy": 236100.0,
+   "unrealized_pnl_jpy": 0.0,
+   "unrealized_pnl_pct": 0.0
+  },
+  {
+   "trade_id": "1127a4bf-128e-4fe8-835a-c5db3b95c050",
+   "code": "2175",
+   "name": "エス・エム・エス",
+   "entry_date": "2026-12-12",
+   "entry_price": 2538.0,
+   "shares": 100,
+   "last_close": 2547.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2419.86,
+   "high_water": 2602.0,
+   "market_value_jpy": 254700.0,
+   "unrealized_pnl_jpy": 900.0,
+   "unrealized_pnl_pct": 0.0035460992907801418
+  },
+  {
+   "trade_id": "b95a6646-0536-4053-95d1-99c6925fbbd3",
+   "code": "6918",
+   "name": "アバールデータ",
+   "entry_date": "2026-12-12",
+   "entry_price": 2851.0,
+   "shares": 100,
+   "last_close": 3090.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2929.5,
+   "high_water": 3150.0,
+   "market_value_jpy": 309000.0,
+   "unrealized_pnl_jpy": 23900.0,
+   "unrealized_pnl_pct": 0.08383023500526131
+  },
+  {
+   "trade_id": "89fa466d-505c-471a-b698-eabc2906d81b",
+   "code": "6495",
+   "name": "宮入バルブ製作所",
+   "entry_date": "2026-12-12",
+   "entry_price": 91.0,
+   "shares": 3200,
+   "last_close": 110.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 105.09,
+   "high_water": 113.0,
+   "market_value_jpy": 352000.0,
+   "unrealized_pnl_jpy": 60800.0,
+   "unrealized_pnl_pct": 0.2087912087912088
+  },
+  {
+   "trade_id": "342b24f8-7476-41e3-9017-98268ea896d5",
+   "code": "7476",
+   "name": "アズワン",
+   "entry_date": "2026-12-15",
+   "entry_price": 2545.0,
+   "shares": 100,
+   "last_close": 2490.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2366.85,
+   "high_water": 2545.0,
+   "market_value_jpy": 249000.0,
+   "unrealized_pnl_jpy": -5500.0,
+   "unrealized_pnl_pct": -0.021611001964636542
+  },
+  {
+   "trade_id": "644168ad-75c4-4ea5-9c04-3ed68f6c2e2d",
+   "code": "5592",
+   "name": "くすりの窓口",
+   "entry_date": "2026-12-15",
+   "entry_price": 2138.0,
+   "shares": 100,
+   "last_close": 2238.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2081.34,
+   "high_water": 2238.0,
+   "market_value_jpy": 223800.0,
+   "unrealized_pnl_jpy": 10000.0,
+   "unrealized_pnl_pct": 0.04677268475210477
+  },
+  {
+   "trade_id": "8076986e-9c5b-4943-849e-7e9ac3130ccb",
+   "code": "2883",
+   "name": "大冷",
+   "entry_date": "2026-12-15",
+   "entry_price": 1954.0,
+   "shares": 100,
+   "last_close": 1960.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 1822.8,
+   "high_water": 1960.0,
+   "market_value_jpy": 196000.0,
+   "unrealized_pnl_jpy": 600.0,
+   "unrealized_pnl_pct": 0.0030706243602865915
+  },
+  {
+   "trade_id": "568f2607-3098-4d9e-93a1-efa02f44ef18",
+   "code": "7643",
+   "name": "ダイイチ",
+   "entry_date": "2026-12-16",
+   "entry_price": 1587.0,
+   "shares": 100,
+   "last_close": 1585.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 1478.7,
+   "high_water": 1590.0,
+   "market_value_jpy": 158500.0,
+   "unrealized_pnl_jpy": -200.0,
+   "unrealized_pnl_pct": -0.001260239445494644
+  },
+  {
+   "trade_id": "f2ef3a1c-040f-4a7d-a211-07e5b8c0df13",
+   "code": "4212",
+   "name": "積水樹脂",
+   "entry_date": "2026-12-16",
+   "entry_price": 2635.0,
+   "shares": 100,
+   "last_close": 2584.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2450.55,
+   "high_water": 2635.0,
+   "market_value_jpy": 258400.0,
+   "unrealized_pnl_jpy": -5100.0,
+   "unrealized_pnl_pct": -0.01935483870967742
+  },
+  {
+   "trade_id": "64a0145e-c402-4c60-b7dd-f94352fdc7d7",
+   "code": "4549",
+   "name": "栄研化学",
+   "entry_date": "2026-12-18",
+   "entry_price": 2413.0,
+   "shares": 100,
+   "last_close": 2516.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 2340.81,
+   "high_water": 2517.0,
+   "market_value_jpy": 251600.0,
+   "unrealized_pnl_jpy": 10300.0,
+   "unrealized_pnl_pct": 0.04268545379196022
+  },
+  {
+   "trade_id": "2c15f21c-ae64-48eb-823b-04bd7cc6abab",
+   "code": "2411",
+   "name": "ゲンダイエージェンシー",
+   "entry_date": "2026-12-29",
+   "entry_price": 439.0,
+   "shares": 600,
+   "last_close": 444.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 412.92,
+   "high_water": 444.0,
+   "market_value_jpy": 266400.0,
+   "unrealized_pnl_jpy": 3000.0,
+   "unrealized_pnl_pct": 0.011389521640091117
+  },
+  {
+   "trade_id": "425f083d-f5c5-4564-b33d-1475b4aa40dc",
+   "code": "3143",
+   "name": "オーウイル",
+   "entry_date": "2026-12-31",
+   "entry_price": 557.0,
+   "shares": 500,
+   "last_close": 557.0,
+   "last_close_date": "2026-12-30",
+   "stop_line": 518.01,
+   "high_water": 557.0,
+   "market_value_jpy": 278500.0,
+   "unrealized_pnl_jpy": 0.0,
+   "unrealized_pnl_pct": 0.0
+  }
+ ]
+}
